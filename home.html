@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Home - Alfe Brainrots</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>Bem-vindo(a), {{ usuario }}!</h1>
+    <p>Você está logado no Alfe Brainrots.</p>
+    <a href="{{ url_for('logout') }}">Sair</a>
+</body>
+</html>
